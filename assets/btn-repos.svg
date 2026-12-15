@@ -9,6 +9,8 @@
     </style>
   </defs>
   <rect x="1" y="1" width="168" height="36" rx="10" fill="url(#bg)" stroke="#1F2937" stroke-width="1.3" />
-  <circle cx="24" cy="19" r="3.5" fill="#34D399" />
-  <text x="35" y="23" class="mono" font-size="11"><tspan fill="#94A3B8">Repos</tspan><tspan fill="#334155"> · </tspan><tspan fill="#F8FAFC" font-weight="600">Explore</tspan></text>
+  <g transform="translate(21, 12) scale(0.5833)">
+    <path stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 3v12M18 9a3 3 0 100-6 3 3 0 000 6zM6 21a3 3 0 100-6 3 3 0 000 6zM18 9a9 9 0 01-9 9" />
+  </g>
+  <text x="42" y="23" class="mono" font-size="10.5"><tspan fill="#94A3B8">Repos</tspan><tspan fill="#334155"> · </tspan><tspan fill="#F8FAFC" font-weight="600">Explore</tspan></text>
 </svg>
