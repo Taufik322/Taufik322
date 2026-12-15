@@ -10,6 +10,5 @@
   <a href="mailto:upik.taufik52@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-0B0F17?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=111827" alt="Email" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/muhammad-taufik-hidayat/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B0F17?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=111827" alt="LinkedIn" /></a>&nbsp;
   <a href="https://instagram.com/mdtfk"><img src="https://img.shields.io/badge/Instagram-Follow-0B0F17?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=111827" alt="Instagram" /></a><br/>
-  -->
   <img src="./assets/footer.svg" width="100%" alt="Terminal Footer" />
 </div>
