@@ -65,15 +65,15 @@
     <!-- JSON content -->
     <g class="mono" font-size="11.5">
       <text x="46" y="61" fill="#64748B">{</text>
-      <text x="46" y="81"><tspan fill="#38BDF8">  "name"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#34D399">"Muhammad Taufik Hidayat"</tspan><tspan fill="#64748B">,</tspan></text>
-      <text x="46" y="101"><tspan fill="#38BDF8">  "location"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#34D399">"Indonesia"</tspan><tspan fill="#64748B">,</tspan></text>
-      <text x="46" y="121"><tspan fill="#38BDF8">  "role"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#34D399">"Mobile, Backend &amp; Systems"</tspan><tspan fill="#64748B">,</tspan></text>
-      <text x="46" y="141"><tspan fill="#38BDF8">  "focus"</tspan><tspan fill="#64748B">: [</tspan></text>
-      <text x="46" y="161"><tspan fill="#E2E8F0">    "Clean UI &amp; responsive web apps"</tspan><tspan fill="#64748B">,</tspan></text>
-      <text x="46" y="181"><tspan fill="#E2E8F0">    "Native Android (Kotlin)"</tspan><tspan fill="#64748B">,</tspan></text>
-      <text x="46" y="201"><tspan fill="#E2E8F0">    "Low-latency desktop &amp; Win32"</tspan></text>
-      <text x="46" y="221" fill="#64748B">  ],</text>
-      <text x="46" y="241"><tspan fill="#38BDF8">  "motto"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#FBBF24">"Build practical software."</tspan></text>
+      <text x="60" y="81"><tspan fill="#38BDF8">"name"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#34D399">"Muhammad Taufik Hidayat"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="60" y="101"><tspan fill="#38BDF8">"location"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#34D399">"Indonesia"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="60" y="121"><tspan fill="#38BDF8">"role"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#34D399">"Mobile, Backend &amp; Systems"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="60" y="141"><tspan fill="#38BDF8">"focus"</tspan><tspan fill="#64748B">: [</tspan></text>
+      <text x="74" y="161"><tspan fill="#E2E8F0">"Clean UI &amp; responsive web apps"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="74" y="181"><tspan fill="#E2E8F0">"Native Android (Kotlin)"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="74" y="201"><tspan fill="#E2E8F0">"Low-latency desktop &amp; Win32"</tspan></text>
+      <text x="60" y="221" fill="#64748B">],</text>
+      <text x="60" y="241"><tspan fill="#38BDF8">"motto"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#FBBF24">"Build practical software."</tspan></text>
       <text x="46" y="261" fill="#64748B">}</text>
     </g>
   </g>
