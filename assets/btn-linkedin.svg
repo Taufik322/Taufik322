@@ -1,0 +1,14 @@
+<svg width="170" height="38" viewBox="0 0 170 38" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LinkedIn Connect">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="170" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="168" height="36" rx="10" fill="url(#bg)" stroke="#1F2937" stroke-width="1.3" />
+  <circle cx="18" cy="19" r="3.5" fill="#0EA5E9" />
+  <text x="29" y="23" class="mono" font-size="11"><tspan fill="#94A3B8">LinkedIn</tspan><tspan fill="#334155"> · </tspan><tspan fill="#F8FAFC" font-weight="600">Connect</tspan></text>
+</svg>
