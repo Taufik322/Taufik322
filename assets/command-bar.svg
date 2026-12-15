@@ -1,0 +1,70 @@
+<svg width="900" height="44" viewBox="0 0 900 44" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Developer Focus Command Bar">
+  <defs>
+    <linearGradient id="barBg" x1="0" y1="0" x2="900" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .cursor { animation: blink 1s infinite; }
+
+      @keyframes s1 {
+        0%, 21% { opacity: 1; }
+        25%, 96% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+      @keyframes s2 {
+        0%, 22% { opacity: 0; }
+        26%, 46% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes s3 {
+        0%, 47% { opacity: 0; }
+        51%, 71% { opacity: 1; }
+        75%, 100% { opacity: 0; }
+      }
+      @keyframes s4 {
+        0%, 72% { opacity: 0; }
+        76%, 96% { opacity: 1; }
+        100% { opacity: 0; }
+      }
+      .t1 { animation: s1 12s infinite ease-in-out; }
+      .t2 { opacity: 0; animation: s2 12s infinite ease-in-out; }
+      .t3 { opacity: 0; animation: s3 12s infinite ease-in-out; }
+      .t4 { opacity: 0; animation: s4 12s infinite ease-in-out; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="42" rx="12" fill="url(#barBg)" stroke="#1F2937" stroke-width="1.5" />
+  <line x1="16" y1="1.5" x2="884" y2="1.5" stroke="url(#accentLine)" stroke-width="1" />
+
+  <!-- Left prompt pill -->
+  <rect x="14" y="10" width="76" height="24" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1" />
+  <text x="24" y="25.5" class="mono" font-size="11" fill="#38BDF8">❯</text>
+  <text x="38" y="25.5" class="mono" font-size="10.5" fill="#94A3B8">focus</text>
+
+  <!-- Animated focus lines -->
+  <text x="106" y="26" class="mono t1" font-size="12" fill="#E2E8F0">
+    Backend Web &amp; REST APIs with <tspan fill="#38BDF8" font-weight="600">PHP</tspan><tspan class="cursor" fill="#38BDF8"> ▋</tspan>
+  </text>
+  <text x="106" y="26" class="mono t2" font-size="12" fill="#E2E8F0">
+    Native Android Apps crafted with <tspan fill="#34D399" font-weight="600">Kotlin</tspan><tspan class="cursor" fill="#34D399"> ▋</tspan>
+  </text>
+  <text x="106" y="26" class="mono t3" font-size="12" fill="#E2E8F0">
+    Low-Latency Desktop &amp; <tspan fill="#38BDF8" font-weight="600">Windows Win32</tspan> System Tools<tspan class="cursor" fill="#38BDF8"> ▋</tspan>
+  </text>
+  <text x="106" y="26" class="mono t4" font-size="12" fill="#E2E8F0">
+    Clean UI, Practical Software &amp; <tspan fill="#A78BFA" font-weight="600">AI Workflows</tspan><tspan class="cursor" fill="#A78BFA"> ▋</tspan>
+  </text>
+
+  <!-- Right subtle tag -->
+  <rect x="810" y="11" width="74" height="22" rx="11" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+  <circle cx="824" cy="22" r="3" fill="#38BDF8" />
+  <text x="833" y="25.5" class="mono" font-size="10" fill="#64748B">ACTIVE</text>
+</svg>
