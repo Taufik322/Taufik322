@@ -1,0 +1,158 @@
+<svg width="900" height="286" viewBox="0 0 900 286" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="About Muhammad Taufik Hidayat and Tech Stack">
+  <defs>
+    <linearGradient id="cardBgL" x1="0" y1="0" x2="460" y2="286" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="cardBgR" x1="477" y1="0" x2="900" y2="286" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <radialGradient id="glowL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(80 260) rotate(-30) scale(200 130)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowR" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(840 60) rotate(135) scale(210 150)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.13" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B" opacity="0.6" />
+    </pattern>
+    <clipPath id="clipL">
+      <rect x="1" y="1" width="460" height="284" rx="14" />
+    </clipPath>
+    <clipPath id="clipR">
+      <rect x="477" y="1" width="422" height="284" rx="14" />
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- ==================== LEFT CARD: about.json ==================== -->
+  <g clip-path="url(#clipL)">
+    <rect x="1" y="1" width="460" height="284" fill="url(#cardBgL)" />
+    <rect x="1" y="1" width="460" height="284" fill="url(#dotGrid)" />
+    <rect x="1" y="1" width="460" height="284" fill="url(#glowL)" />
+
+    <!-- Top bar -->
+    <rect x="1" y="1" width="460" height="34" fill="#111827" fill-opacity="0.9" />
+    <line x1="1" y1="35" x2="461" y2="35" stroke="#1F2937" stroke-width="1" />
+    <circle cx="21" cy="18" r="4.2" fill="#EF4444" fill-opacity="0.85" />
+    <circle cx="36" cy="18" r="4.2" fill="#F59E0B" fill-opacity="0.85" />
+    <circle cx="51" cy="18" r="4.2" fill="#22C55E" fill-opacity="0.85" />
+    <text x="69" y="21.5" class="mono" font-size="11" fill="#64748B">~/about.json</text>
+    <rect x="404" y="9" width="42" height="17" rx="8.5" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+    <text x="425" y="20.5" class="mono" font-size="9.5" fill="#38BDF8" text-anchor="middle">JSON</text>
+
+    <!-- Line numbers -->
+    <g class="mono" font-size="11" fill="#334155" text-anchor="end">
+      <text x="34" y="61">01</text>
+      <text x="34" y="81">02</text>
+      <text x="34" y="101">03</text>
+      <text x="34" y="121">04</text>
+      <text x="34" y="141">05</text>
+      <text x="34" y="161">06</text>
+      <text x="34" y="181">07</text>
+      <text x="34" y="201">08</text>
+      <text x="34" y="221">09</text>
+      <text x="34" y="241">10</text>
+      <text x="34" y="261">11</text>
+    </g>
+
+    <!-- JSON content -->
+    <g class="mono" font-size="11.5">
+      <text x="46" y="61" fill="#64748B">{</text>
+      <text x="46" y="81"><tspan fill="#38BDF8">  "name"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#34D399">"Muhammad Taufik Hidayat"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="46" y="101"><tspan fill="#38BDF8">  "location"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#34D399">"Indonesia"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="46" y="121"><tspan fill="#38BDF8">  "role"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#34D399">"Mobile, Backend &amp; Systems"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="46" y="141"><tspan fill="#38BDF8">  "focus"</tspan><tspan fill="#64748B">: [</tspan></text>
+      <text x="46" y="161"><tspan fill="#E2E8F0">    "Clean UI &amp; responsive web apps"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="46" y="181"><tspan fill="#E2E8F0">    "Native Android (Kotlin)"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="46" y="201"><tspan fill="#E2E8F0">    "Low-latency desktop &amp; Win32"</tspan></text>
+      <text x="46" y="221" fill="#64748B">  ],</text>
+      <text x="46" y="241"><tspan fill="#38BDF8">  "motto"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#FBBF24">"Build practical software."</tspan></text>
+      <text x="46" y="261" fill="#64748B">}</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="460" height="284" rx="14" stroke="#1F2937" stroke-width="1.5" />
+
+  <!-- ==================== RIGHT CARD: tech-stack ==================== -->
+  <g clip-path="url(#clipR)">
+    <rect x="477" y="1" width="422" height="284" fill="url(#cardBgR)" />
+    <rect x="477" y="1" width="422" height="284" fill="url(#dotGrid)" />
+    <rect x="477" y="1" width="422" height="284" fill="url(#glowR)" />
+
+    <!-- Top bar -->
+    <rect x="477" y="1" width="422" height="34" fill="#111827" fill-opacity="0.9" />
+    <line x1="477" y1="35" x2="899" y2="35" stroke="#1F2937" stroke-width="1" />
+    <text x="497" y="21.5" class="mono" font-size="11" fill="#38BDF8">$_</text>
+    <text x="517" y="21.5" class="mono" font-size="11" fill="#64748B">~/tech-stack</text>
+    <rect x="822" y="9" width="60" height="17" rx="8.5" fill="#0F172A" stroke="#1E293B" stroke-width="1" />
+    <text x="852" y="20.5" class="mono" font-size="9.5" fill="#34D399" text-anchor="middle">STACK</text>
+
+    <!-- PRIMARY -->
+    <text x="497" y="60" class="mono" font-size="9.5" fill="#64748B" letter-spacing="0.9">PRIMARY</text>
+
+    <rect x="497" y="70" width="76" height="28" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="511" cy="84" r="3.5" fill="#777BB4" />
+    <text x="522" y="88" class="mono" font-size="11.5" fill="#F8FAFC">PHP</text>
+
+    <rect x="581" y="70" width="90" height="28" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="595" cy="84" r="3.5" fill="#7F52FF" />
+    <text x="606" y="88" class="mono" font-size="11.5" fill="#F8FAFC">Kotlin</text>
+
+    <rect x="679" y="70" width="98" height="28" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="693" cy="84" r="3.5" fill="#3DDC84" />
+    <text x="704" y="88" class="mono" font-size="11.5" fill="#F8FAFC">Android</text>
+
+    <!-- WEB & SYSTEMS -->
+    <text x="497" y="122" class="mono" font-size="9.5" fill="#64748B" letter-spacing="0.9">WEB &amp; SYSTEMS</text>
+
+    <rect x="497" y="132" width="90" height="28" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="511" cy="146" r="3.5" fill="#3776AB" />
+    <text x="522" y="150" class="mono" font-size="11.5" fill="#E2E8F0">Python</text>
+
+    <rect x="595" y="132" width="66" height="28" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="609" cy="146" r="3.5" fill="#A855F7" />
+    <text x="620" y="150" class="mono" font-size="11.5" fill="#E2E8F0">C#</text>
+
+    <rect x="669" y="132" width="114" height="28" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="683" cy="146" r="3.5" fill="#F7DF1E" />
+    <text x="694" y="150" class="mono" font-size="11.5" fill="#E2E8F0">JavaScript</text>
+
+    <rect x="497" y="168" width="84" height="28" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="511" cy="182" r="3.5" fill="#E34F26" />
+    <text x="522" y="186" class="mono" font-size="11.5" fill="#E2E8F0">HTML5</text>
+
+    <rect x="589" y="168" width="76" height="28" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="603" cy="182" r="3.5" fill="#38BDF8" />
+    <text x="614" y="186" class="mono" font-size="11.5" fill="#E2E8F0">CSS3</text>
+
+    <rect x="673" y="168" width="102" height="28" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="687" cy="182" r="3.5" fill="#34D399" />
+    <text x="698" y="186" class="mono" font-size="11.5" fill="#E2E8F0">REST API</text>
+
+    <!-- TOOLS & ECOSYSTEM -->
+    <text x="497" y="220" class="mono" font-size="9.5" fill="#64748B" letter-spacing="0.9">TOOLS &amp; ECOSYSTEM</text>
+
+    <rect x="497" y="230" width="80" height="28" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="511" cy="244" r="3.5" fill="#E2E8F0" />
+    <text x="522" y="248" class="mono" font-size="11.5" fill="#CBD5E1">Unity</text>
+
+    <rect x="585" y="230" width="82" height="28" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="599" cy="244" r="3.5" fill="#38BDF8" />
+    <text x="610" y="248" class="mono" font-size="11.5" fill="#CBD5E1">Win32</text>
+
+    <rect x="675" y="230" width="136" height="28" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="689" cy="244" r="3.5" fill="#3DDC84" />
+    <text x="700" y="248" class="mono" font-size="11.5" fill="#CBD5E1">Android Studio</text>
+
+    <rect x="819" y="230" width="60" height="28" rx="7" fill="#111827" stroke="#1E293B" stroke-width="1" />
+    <circle cx="833" cy="244" r="3.5" fill="#F05032" />
+    <text x="844" y="248" class="mono" font-size="11.5" fill="#CBD5E1">Git</text>
+  </g>
+  <rect x="477" y="1" width="422" height="284" rx="14" stroke="#1F2937" stroke-width="1.5" />
+</svg>
